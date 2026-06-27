@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="create account.css">
+<title>Create Account</title>
+
+
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="left">
+
+<div class="logo">
+
+🛍 SHOPORA
+
+</div>
+
+<h1>Create your account</h1>
+
+<p>
+
+Join SHOPORA and start exploring products,
+adding items to cart and placing orders.
+
+</p>
+
+<div class="feature">
+
+<div class="box">
+⚡ Quick registration
+</div>
+
+<div class="box">
+🛒 Save your shopping
+</div>
+
+<div class="box">
+💳 Easy checkout
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="right">
+
+<div class="small">
+
+New customer
+
+</div>
+
+<h2>
+
+Create your account
+
+</h2>
+
+<p>
+
+Register now and start shopping.
+
+</p>
+
+
+
+<div class="input">
+
+<label>Email address</label>
+
+<div class="field">
+
+<i class="fa fa-envelope"></i>
+
+<input
+type="email"
+placeholder="abc@gmail.com">
+
+</div>
+
+</div>
+
+<form id="registerForm">
+
+<div class="input">
+
+<label>Password</label>
+
+<div class="field">
+
+<i class="fa fa-lock"></i>
+
+<input
+type="password"
+placeholder="******">
+
+</div>
+
+</div>
+
+
+
+<div class="input">
+
+<label>Confirm Password</label>
+
+<div class="field">
+
+<i class="fa fa-lock"></i>
+
+<input
+type="password"
+placeholder="******">
+
+</div>
+
+</div>
+
+
+<button type="submit">
+
+Create Account
+
+</button>
+
+<div class="login">
+
+Already have account?
+
+<a href="login.html">
+
+Login here
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+</form>
+<script>
+
+document.querySelector("form")
+.addEventListener(
+"submit",
+
+function(e){
+
+e.preventDefault();
+
+alert(
+"Account Created Successfully!"
+);
+
+window.location.href=
+"login.html";
+
+}
+
+);
+
+</script>
+</body>
+</html>

@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<title>Add Product</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f5f7fa;
+}
+
+.container{
+width:1200px;
+margin:auto;
+padding:35px;
+}
+
+.nav{
+
+background:white;
+
+padding:18px 30px;
+
+display:flex;
+
+justify-content:space-between;
+
+border-radius:10px;
+
+margin-bottom:30px;
+
+}
+
+.leftnav{
+
+display:flex;
+
+gap:25px;
+
+}
+
+.leftnav a{
+
+text-decoration:none;
+
+color:#444;
+
+}
+
+.rightnav{
+
+color:#666;
+
+}
+
+.title{
+
+font-size:40px;
+
+font-weight:bold;
+
+margin:20px 0;
+
+}
+
+.wrapper{
+
+display:flex;
+
+gap:25px;
+
+}
+
+.form{
+
+flex:2;
+
+background:white;
+
+padding:35px;
+
+border-radius:12px;
+
+}
+
+.tip{
+
+flex:1;
+
+background:white;
+
+padding:30px;
+
+border-radius:12px;
+
+}
+
+h2{
+
+margin-bottom:15px;
+
+}
+
+.small{
+
+color:#777;
+
+margin-bottom:30px;
+
+}
+
+label{
+
+display:block;
+
+margin-top:18px;
+
+margin-bottom:8px;
+
+font-weight:bold;
+
+}
+
+input,
+textarea,
+select{
+
+width:100%;
+
+padding:14px;
+
+border:1px solid #ddd;
+
+border-radius:8px;
+
+}
+
+textarea{
+
+height:140px;
+
+resize:none;
+
+}
+
+.row{
+
+display:flex;
+
+gap:20px;
+
+}
+
+.preview{
+
+margin-top:15px;
+
+width:180px;
+
+height:180px;
+
+border:2px dashed #ddd;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+border-radius:10px;
+
+color:#777;
+
+}
+
+.btn{
+
+margin-top:25px;
+
+padding:15px;
+
+width:100%;
+
+background:#0d6efd;
+
+color:white;
+
+border:none;
+
+border-radius:10px;
+
+cursor:pointer;
+
+}
+
+.btn:hover{
+
+background:#0054e8;
+
+}
+
+.tipicon{
+
+width:70px;
+
+height:70px;
+
+background:#eef5ff;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+border-radius:50%;
+
+font-size:30px;
+
+color:#0d6efd;
+
+margin-bottom:20px;
+
+}
+
+.tip ul{
+
+margin-top:20px;
+
+padding-left:20px;
+
+line-height:35px;
+
+color:#666;
+
+}
+
+.footer{
+
+margin-top:60px;
+
+background:white;
+
+padding:50px;
+
+display:flex;
+
+justify-content:space-between;
+
+}
+
+.footer p{
+
+margin:10px 0;
+
+color:#666;
+
+}
+
+.logo{
+
+font-size:30px;
+
+font-weight:bold;
+
+color:#0d6efd;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="nav">
+
+<div class="leftnav">
+
+<a href="#">☰ All category</a>
+
+<a href="#">Hot offers</a>
+
+<a href="#">Gift boxes</a>
+
+<a href="#">Projects</a>
+
+<a href="#">Help</a>
+
+</div>
+
+<div class="rightnav">
+
+English, USD • Ship to 🇩🇪
+
+</div>
+
+</div>
+
+<div style="color:gray">
+Admin / Products / Create
+</div>
+
+<div class="title">
+Add New Product
+</div>
+
+
+<div class="wrapper">
+
+<div class="form">
+
+<h2>
+Product Information
+</h2>
+
+<div class="small">
+Fill product details
+</div>
+
+
+<label>
+Product Name
+</label>
+
+<input placeholder="Example: iPhone 14 Pro Max">
+
+
+<label>
+Description
+</label>
+
+<textarea
+placeholder="Write product description...">
+</textarea>
+
+
+<div class="row">
+
+<div style="flex:1">
+
+<label>
+Price
+</label>
+
+<input
+type="number"
+placeholder="0">
+
+</div>
+
+
+<div style="flex:1">
+
+<label>
+Stock
+</label>
+
+<input
+type="number"
+placeholder="0">
+
+</div>
+
+</div>
+
+
+<label>
+Category
+</label>
+
+<select>
+
+<option>
+Select Category
+</option>
+
+<option>
+Electronics
+</option>
+
+<option>
+Fashion
+</option>
+
+<option>
+Accessories
+</option>
+
+</select>
+
+
+<label>
+Image URL / Image Path
+</label>
+
+<input
+id="imgInput"
+placeholder="/images/products/watch.jpg">
+
+
+<label>
+Image Preview
+</label>
+
+<div class="preview">
+
+<img
+id="previewImage"
+style="
+width:100%;
+height:100%;
+object-fit:contain;
+display:none;">
+
+<span id="placeholder">
+Preview
+</span>
+
+</div>
+
+<!-- <button class="btn">
+
+<i class="fa-solid fa-floppy-disk"></i>
+
+Save Product
+
+</button> -->
+<button
+class="btn"
+onclick="saveProduct()">
+
+Save Product
+
+</button>
+</div>
+
+
+
+<div class="tip">
+
+<div class="tipicon">
+
+📦
+
+</div>
+
+<h2>
+
+Product Tips
+
+</h2>
+
+<p>
+
+Add clear names and useful descriptions.
+
+</p>
+
+<ul>
+
+<li>Image path start with /images/</li>
+
+<li>Stock cannot be negative</li>
+
+<li>Select correct category</li>
+
+<li>Keep descriptions short</li>
+
+</ul>
+
+</div>
+
+</div>
+
+
+
+<div class="footer">
+
+<div>
+
+<div class="logo">
+
+SHOPORA
+
+</div>
+
+</div>
+
+<div>
+
+<h3>
+
+About
+
+</h3>
+
+<p>About us</p>
+
+<p>Categories</p>
+
+</div>
+
+<div>
+
+<h3>
+
+Information
+
+</h3>
+
+<p>Shipping</p>
+
+<p>Help Center</p>
+
+</div>
+
+<div>
+
+<h3>
+
+Users
+
+</h3>
+
+<p>Login</p>
+
+<p>Orders</p>
+
+</div>
+
+</div>
+
+</div>
+<script>
+
+const input =
+document.getElementById("imgInput");
+
+const image =
+document.getElementById("previewImage");
+
+const text =
+document.getElementById("placeholder");
+
+
+input.addEventListener("input",()=>{
+
+let path=input.value;
+
+if(path!==""){
+
+image.src=path;
+
+image.style.display="block";
+
+text.style.display="none";
+
+}
+
+});
+
+
+function saveProduct(){
+
+alert(
+"✅ Product Saved Successfully!"
+);
+
+}
+
+</script>
+</body>
+</html>
